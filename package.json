@@ -11,10 +11,10 @@
     "umd"
   ],
   "scripts": {
-    "build": "nwb build-react-component --copy-files",
+    "build": "node init && nwb build-react-component --copy-files",
     "clean": "nwb clean-module && nwb clean-demo",
     "prepublishOnly": "npm run build",
-    "start": "nwb serve-react-demo",
+    "start": "node init && nwb serve-react-demo",
     "test": "jest --watch --no-cache",
     "test:cover": "jest --coverage",
     "open:coverage": "open ./coverage/lcov-report/index.html"
@@ -25,7 +25,7 @@
     "pdfjs-dist": "2.0.338"
   },
   "peerDependencies": {
-    "react": "16.x"
+    "react": "18.x"
   },
   "devDependencies": {
     "@babel/plugin-proposal-class-properties": "^7.8.3",
